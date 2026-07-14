@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.db
+node_modules/
+dist/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+uploads/materials/*
+!uploads/materials/.gitkeep
